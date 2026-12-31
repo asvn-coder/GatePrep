@@ -1,0 +1,6 @@
+{
+  "name": "SolveDesk — UI/UX Preview Studio",
+  "description": "Interactive UI/UX preview studio to compare study layouts before building your PDF Question Solver with contextual AI explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
